@@ -1,0 +1,24 @@
+{
+    "host_version":  "1.9.6",
+    "shell_version":  "1.9.6",
+    "published_at":  "2026-11-30 01:14",
+    "notes":  [
+                  "全面修复竖屏切屏栏标题截断、顶部状态胶囊越界等各类长短文本显示问题，竖屏默认精编 16 枚高频无重复快捷按键，设置面板新增重复按钮智能告警与一键去重，狙击放大镜支持 1.5x~5.0x 自定义倍率",
+                  "桌面端与移动端更新下载全面支持实时进度条、已下载体积与 MB/s 速率展示；彻底根治手机切换本地 HTTPS (:8783) 卡死问题（内置预检 + 3.6 秒自动回退看门狗）",
+                  "重写体感飞鼠 One-Euro 滤波与防抖死区曲线消除跳跃感，支持手机侧边物理键充当左键拖拽/右键/滚轮翻页及触控滚轮轴事件；深度升级「按住说话」16kHz 抗混叠重采样 + AGC 自动增益与静音防幻觉识别",
+                  "打通 Wi-Fi ⇄ 5G 蜂窝双网双向无感自愈（修复断 Wi-Fi 重连失败及恢复 Wi-Fi 后自动探测升级回 0ms 局域网直连），升级本机滚动日志与云端监控后台（/__rc_ops 实时并发、成功率、IP、订阅与错误诊断日志）"
+              ],
+    "exe_sha256":  "9de782449b976d383093147eee55f3999151015674423603203d2efa1fb87fbe",
+    "exe_size_bytes":  20195840,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.6/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.6/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "b35bab8f1e0ef275e26ffa97aea4ff9fcf12976fb82b59c61c2d37b3f6720003",
+    "apk_size_bytes":  41440,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.6/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.6/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
