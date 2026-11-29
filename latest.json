@@ -1,0 +1,22 @@
+{
+    "host_version":  "1.9.1",
+    "shell_version":  "1.9.1",
+    "published_at":  "2026-11-29 16:49",
+    "notes":  [
+                  "桌面端控制台全新视觉层级设计（简洁模式专注高频直觉操作，专业模式分区分色呈现全量遥测）",
+                  "统一全端版本号为 v1.9.1（桌面端、鸿蒙 DevEco 工程、安卓 APK 与网页端同步一致）",
+                  "修复公网直接下载链接（移除失效双协议头镜像，改为稳定单协议头公网加速与本机智能跳转）",
+                  "移除弹窗左下角冗余丑陋的返回按钮，新增发前图片编辑工作台并修复竖屏底栏按钮高度"
+              ],
+    "exe_sha256":  "b42e26684743001b78376ff9861846c0d6f8d0afeac39d620679a9b10246d4ed",
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.1/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.1/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "3e853af6d773fac001b8b874f5c2841a4e1c5aff46e3e03ef1b23e11b0cacf27",
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.1/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.1/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
