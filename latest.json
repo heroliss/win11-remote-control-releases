@@ -1,0 +1,22 @@
+{
+    "host_version":  "1.9.5",
+    "shell_version":  "1.9.5",
+    "published_at":  "2026-11-29 23:54",
+    "notes":  [
+                  "修复桌面端窄窗口排版与设备列表越界重叠问题：左侧 6 位安全验证码与设备码采用双层自适应单行防折叠布局，右侧授权设备列表增加独立弹性内滚动容器",
+                  "全面加固安全架构：拔除客户端全部硬编码 TURN/信令/对称算号密钥，切换至 Ed25519 非对称公钥验签，新增本机控制台防 DNS 重绑定/CSRF 保护与分布式 PIN 防爆破自动换码",
+                  "上线官方中转免费月度额度（每月 300MB 应急中转 / 650Kbps 限速保底）与高速流量加油包（10GB/35GB/月卡/年卡）核销引擎，直连全功能永久免费不限速",
+                  "上线云端商业分析、用户硬件/链路画像与在线加密发卡运营后台（/__rc_ops）"
+              ],
+    "exe_sha256":  "ebb32794f72f1576dbb40c18a7b8f28f82cdd44f22866e726296e50f02f98b34",
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.5/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.5/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "05bb580a1cd1bc14ee347ff21ceabbacfc90987bd1ab237e24afafb6777c0b30",
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.5/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.5/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
