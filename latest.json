@@ -1,0 +1,22 @@
+{
+    "host_version":  "1.9.4",
+    "shell_version":  "1.9.4",
+    "published_at":  "2026-11-29 22:22",
+    "notes":  [
+                  "修复先连 Wi‑Fi 再切 5G 流量重连失败问题：新增多路由信令自动漫游（内网 1.5s 快速超时自动无缝切入阿里云/Cloudflare 云中枢与 TURN 中转，无需退回主界面）",
+                  "彻底修复 AV1 编码卡在步骤 4/4 请求关键帧问题：新增 AV1 位流级 KEY_FRAME 检测、DMA 零填充清洗、独立 AV1 SDP 协商、静态屏异步编码刷新与 3.2s 解码器自动回退 H.264 保护",
+                  "升级在线部署与商业化底座：双云中枢与桌面端内置 12 小时动态时效 HMAC-SHA1 TURN 中转凭证、加密激活码核销引擎（RC-...）及阿里云 Caddy 一键 443 绿锁 HTTPS 脚本",
+                  "支持一键统一发布流水线同步 Cloudflare 在线门户与鸿蒙应用市场链接回填"
+              ],
+    "exe_sha256":  "2fbfbbc3c1dc9c0b2c4442bbae733e05e53e01b62f8fb2ba89aca40e331e69e7",
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.4/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.4/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "fae0295e735e30f1f563c05d0b8e7fe65b969340b18ce4a21aecbc4521359396",
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.4/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.4/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
