@@ -1,0 +1,22 @@
+{
+    "host_version":  "1.9.2",
+    "shell_version":  "1.9.2",
+    "published_at":  "2026-11-29 17:49",
+    "notes":  [
+                  "桌面端重构为「快速连接 / 控制其他电脑 / 屏幕与虚拟屏 / 网络诊断与设置」四页签零重复架构，新增验证码默认防窥掩码与一键防窥遮罩",
+                  "支持鸿蒙与安卓系统侧滑/返回键按 UI 面板层级逐层返回（图片编辑 -\u003e 外设舱 -\u003e 设置 -\u003e 输入法/触控板 -\u003e 远控画面）",
+                  "竖屏观看物理显示器时自动将底部操控区扩充至最大，底栏采用无横向滚动自适应排版，重做三选一直觉横竖屏切换器并支持横屏一键切回竖屏",
+                  "根治点击电脑窗口标题栏误弹手机输入法问题，全面升级纯触控板双层玻璃顶栏，并修复图片编辑底部按钮重叠"
+              ],
+    "exe_sha256":  "2e4d776edc317c77251b087e7acac23820f6b9060deef870aa9d4d38844f4185",
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.2/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.2/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "ea664d4c1e07df3d08282f24cad7bd464283d94699ccb891179352204364cffc",
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.2/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.2/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
