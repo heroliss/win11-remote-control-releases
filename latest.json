@@ -1,0 +1,22 @@
+{
+    "host_version":  "1.9.3",
+    "shell_version":  "1.9.3",
+    "published_at":  "2026-11-29 18:07",
+    "notes":  [
+                  "全面重构「虚拟屏与吸窗」页面：采用上下双层宽体屏幕卡片与窗口操作卡片，彻底消除左侧文字窄条挤压与过高行距，并将低频联动策略收拢为可折叠抽屉",
+                  "彻底修复「切入满血 HTTPS 通道」报错断连问题：修正公网官方 HTTPS 节点域名，鸿蒙与安卓原生 App 局域网连接自动直连 :8783 满血安全通道并自动放行内网自签证书与麦克风/相机权限",
+                  "普通手机浏览器在局域网点击升级 HTTPS 时新增智能证书预检与三选一免断连切换面板（一键切云端官方绿锁 HTTPS / 新标签页信任一次内网证书 / 安装本地 CA）",
+                  "精简 Cloudflare 在线门户部署体积（剔除冗余二进制包静态拷贝，仅保留百 KB 级前端门户资源）"
+              ],
+    "exe_sha256":  "d228048ae603d14a51a1b316e308f8743521178166e88fe710c6871bc4ab043d",
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.3/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.3/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "5a45e5755dd096920b3864ad46aea039df259bbf3b6b72eade40f11a77c3c803",
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.3/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.3/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
