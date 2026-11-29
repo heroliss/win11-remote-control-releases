@@ -1,0 +1,24 @@
+{
+    "host_version":  "1.9.0",
+    "shell_version":  "1.1.0",
+    "published_at":  "2026-11-29 14:16",
+    "notes":  [
+                  "新增发前图片编辑工作台（画笔、箭头、方框、马赛克、比例裁剪、90°旋转翻转与一键直发原图）",
+                  "修复竖屏底栏按钮高度被挤压问题，优化全尺寸按钮最小高度与触控热区",
+                  "全部二维码、客户端下载与检查更新升级为面向外网大众用户的公网通用方案",
+                  "桌面端与安卓客户端新增公网检查更新与一键在线安全校验升级（SHA-256）"
+              ],
+    "exe_sha256":  "ad84cbb2c152c9138c33e3967aa52f6143681ad11b518477232ddd42f2da7ce6",
+    "exe_urls":  [
+                     "https://ghfast.top/https://github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.0/win11-remote-host.exe",
+                     "https://gh-proxy.com/https://github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.0/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.0/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "67ab935e85a08110cba06453b5a39d61add4525a38e595520d209180cf4a6530",
+    "apk_urls":  [
+                     "https://ghfast.top/https://github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.0/win11-remote-control.apk",
+                     "https://gh-proxy.com/https://github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.0/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.0/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
