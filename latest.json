@@ -1,0 +1,24 @@
+{
+    "host_version":  "2.0.1",
+    "shell_version":  "2.0.1",
+    "published_at":  "2026-11-30 13:24",
+    "notes":  [
+                  "重构发前截图/图片编辑工作台：横屏自动切换左工具栏+全高画布+右属性三栏专业布局，支持长截图/超宽图一键跨轴铺满精修，并彻底根治双指缩放平移误留笔迹问题",
+                  "重设计「移入程序」与虚拟屏活动窗口卡片：双层全宽标题架构完整展示长窗口标题，不再挤压截断",
+                  "修复画面外黑边区域误控远程鼠标问题，并为本机 :8783 加密端口补充防回声啸叫与失焦按键自动释放保护",
+                  "扩充横屏双翼默认布局至 14+14=28 个无重复实用键、修复按钮上下裁字，升级「体感飞鼠」为抬手点按开关 + 长按重设当前握姿原点（取消常驻顶栏遮挡），并加入全局列表弹簧拉伸回弹动效与分区设置打磨"
+              ],
+    "exe_sha256":  "a2d456430b118eacf62638f40700e8ddc43d893bb9c851a78f6faa097d47534f",
+    "exe_size_bytes":  20508160,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.0.1/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.0.1/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "31a3759051c695136dc4ee9885a0e2cfa74b2d307cd480c81c72fe16168c15db",
+    "apk_size_bytes":  41439,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.0.1/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.0.1/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
