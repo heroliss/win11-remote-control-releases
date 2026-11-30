@@ -1,0 +1,24 @@
+{
+    "host_version":  "1.9.8",
+    "shell_version":  "1.9.8",
+    "published_at":  "2026-11-30 10:24",
+    "notes":  [
+                  "飞鼠新增「前后(上下)反转」与「左右方向反转」双轴独立开关（设置面板与无线外设舱同步生效）",
+                  "横屏左右双翼默认升级为每侧 10 键共 20 枚零重复高频实用按键，保留黄金拇指位左键/右键水平对齐并支持顺滑纵向滚动",
+                  "彻底修复横屏「避开刘海/挖孔安全区」单侧按键被挤压成细条及手机浏览器顶栏导致两侧面板被压窄问题，并新增网页端「⛶ 全屏隐藏顶栏」一键沉浸胶囊",
+                  "横屏「左键」「右键」「滚轮槽」等滑动手势控件升级专属斜纹/横纹防滑触感边框样式，与普通可滑列表按键一眼区分"
+              ],
+    "exe_sha256":  "a59839c43e25af194f6c85672129e052c5205b431c6d782ed196a686bf71200e",
+    "exe_size_bytes":  20289024,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.8/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.8/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "1185d260877654d627d4179886944f17a68031f68ead5903ca47c36c5c5743cf",
+    "apk_size_bytes":  41440,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.8/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.8/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
