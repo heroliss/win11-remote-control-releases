@@ -1,0 +1,24 @@
+{
+    "host_version":  "2.4.3",
+    "shell_version":  "2.4.3",
+    "published_at":  "2026-11-30 22:35",
+    "notes":  [
+                  "彻底根治 AV1 \u003c20 FPS 掉帧与卡顿：修正 CODECAPI_AVEncCommonBufferSize 字节/比特单位换算导致的 1 秒超大 VBV 缓冲（实测消除每 3 帧 43KB 的 Golden 突发，降至均匀 7~9KB）、移除 Windows 下耗时 2.5ms 的 \tokio::time::sleep(1ms) 分批发包阻塞、补齐 MediaEngine AV1 Level 5.1 (level-idx=13) 注册与 900ms PLI 防冲刷保护",
+                  "状态栏 HUD 与设置面板完整展示双端硬编/软编、硬解/CPU软解及实测解码器：修正移动端 WebView powerEfficientDecoder: false 误判硬件解码器为软解的问题，HUD 2/4、3/4、4/4 档均直观展示编码端与解码端软硬件模式与单帧毫秒数",
+                  "根治桌面端无边框窗口缩小时右下侧白边、调大默认窗口尺寸（自适应 1180×760）并精简移除电脑端冗余的公网下载与复制安装链接按钮",
+                  "补全手机端（鸿蒙 NEXT / 安卓 / 网页端）本机专属设备码 \rc-phxxxx、高清二维码与 6 位安全验证码及扫码控手机能力；修复鸿蒙壳热同步版本号持久化，消除每次打开重复提示旧壳版本"
+              ],
+    "exe_sha256":  "b69b08d528e85fb37b3cee7814f9b7cf53cc36fb3ef390bda8f6551fa63a51d2",
+    "exe_size_bytes":  20765696,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.3/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.3/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "45939926a41b9741e08283f914883ecf1fd88331d6616a794fd9cbf186c449a9",
+    "apk_size_bytes":  70199,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.3/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.3/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
