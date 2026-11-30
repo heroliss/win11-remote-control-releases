@@ -1,0 +1,25 @@
+{
+    "host_version":  "2.4.4",
+    "shell_version":  "2.4.4",
+    "published_at":  "2026-12-01 00:30",
+    "notes":  [
+                  "实机遥测根治鸿蒙/移动端 AV1 20~50ms 软解卡顿与 H.264/AV1 解码一直显示「待测」：修复 Chromium/ArkWeb 隐私屏蔽解码器名称导致软硬解无法判定的问题，1 秒内实测精确区分系统硬解与 CPU 软解 (dav1d)，AV1 改为 PeakConstrainedVBR 按面积自适应码率并在慢速软解设备上自动无缝回退 60FPS H.264 硬解",
+                  "移除识别率欠佳的内置语音听写，升级为无损「手机录音」直传电脑剪贴板/快投夹（支持本机试听、可选自动粘贴与另存手机），文字语音统一交由手机自带输入法原生完成",
+                  "输入法展开时双指缩放/平移远端画面保持键盘常驻不收起；竖屏模式下点击输入框不再额外放大画面，仅在光标被键盘遮挡时平滑上移避让",
+                  "退格、删除、撤销、重做、翻页与方向键全面支持长按连发，为 20+ 个功能键补齐长按快捷扩展操作并统一配备极淡右上角微光标识；优化切回前台自动重连弹窗状态提示",
+                  "彻底修复苹果 iPhone 等国内直连设备扫描手机二维码打开白屏的问题：默认走国内阿里云低延迟节点直出独立免安装同屏控制页，鸿蒙 NEXT 原生接入系统级 HOME_SCREEN 实时屏幕共享"
+              ],
+    "exe_sha256":  "e9e416acf0b8c1a5d99a826f723335240e4b52d9c30014fdb66beff8a1903da7",
+    "exe_size_bytes":  20798464,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.4/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.4/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "c746e036b9f13a7f7d9b975a5a56514f78b8330aec95eb745ab2e701d92ea318",
+    "apk_size_bytes":  74362,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.4/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.4/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
