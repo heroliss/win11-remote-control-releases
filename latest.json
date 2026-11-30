@@ -1,0 +1,24 @@
+{
+    "host_version":  "2.4.6",
+    "shell_version":  "2.4.6",
+    "published_at":  "2026-12-01 03:15",
+    "notes":  [
+                  "重构全链路重连状态机与顶层全屏弹窗：修复 Wi-Fi 切 5G 移动数据时因混合内容限制无法漫游至国内云中枢导致无限重连的问题，新增 4 次有界自动重连（超次自动暂停省电）、手动暂停/立即重连清晰分离与切回前台静默恢复宽限期，彻底消除后台切回闪弹「暂时无法直连电脑」及竖屏重连/登录框拥挤缩窄问题",
+                  "全平台主界面补齐显著账户登录入口、启动自动登录与账户管理中心：Windows 桌面端顶栏与首页、在线门户、纯血鸿蒙 NEXT 与安卓原生客户端首页均支持一键登录/免费注册、持久自动记住登录、流量额度查看、激活码兑换与名下云端电脑免密同步（内置国内中枢账户接口代理，5G 流量网络下秒级直通）",
+                  "统一手机输入法画面跟随与「画面跟鼠」双轴跟随逻辑：移除旧版独立的单轴抬升变换层，输入法展开时直接复用 DesktopTouchEngine 横竖双轴平滑跟鼠引擎并智能避让底部软键盘，双指缩放平移全程零冲突",
+                  "全面清理内部讨论化网络文案，所有状态提示统一升级为简洁清晰的大众化产品表达"
+              ],
+    "exe_sha256":  "e24ab20132d5bc861ea46c7e639be95c19e7829ba073e87049f71ce48ed10c4b",
+    "exe_size_bytes":  20938752,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.6/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.6/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "6bd2b5e121974729fced12b220cabc7ab5a6fe33a97c5f7e16d134dbecda3e64",
+    "apk_size_bytes":  86653,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.6/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.6/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
