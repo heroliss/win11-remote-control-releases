@@ -1,0 +1,24 @@
+{
+    "host_version":  "2.4.2",
+    "shell_version":  "2.4.2",
+    "published_at":  "2026-11-30 21:30",
+    "notes":  [
+                  "修复 AV1 硬解仅 ~30 FPS 与周期性大帧卡顿：AV1 硬件编码切换为严格 CBR 恒定帧预算消除每 3 帧 Golden 参考帧 43KB~196KB 突发，配合 \u003e14 包亚毫秒微步发包防 UDP 套接字丢包、SDP 升级至 AV1 Level 5.1 (level-idx=13, 4K60/2K120)，并修复移动端 WebView 误报 powerEfficient: false 导致误锁 1080p 的问题，双端硬件 AV1 支持时自动默认推荐 AV1 原画 2K60",
+                  "新增移动端与桌面端 60 秒实时遥测波形曲线图：实时绘制往返延迟 RTT \u0026 JitterBuffer 缓冲、采集编码 vs 终端渲染帧率、单帧编解码耗时（含 16.6ms 预算线）、实时收发码率与丢包/PLI 脉冲",
+                  "全链路编解码参数与本地墙钟日志 100% 实测保真：完整展示电脑端实测编码器（GPU 硬编 vs CPU 软编降级、Profile、VRAM 零拷贝）与终端 WebRTC 实测解码器（硬件 MediaCodec vs CPU 软解、SDP 协商 Profile/Level、静止保帧耗时），日志升级为本地精确毫秒时间",
+                  "彻底根治 port 8780 is already in use (os error 10048) 弹窗与手动合并重复设备：修复计划任务提权与自重启端口竞争，新增 Win32 内核单实例互斥锁与静默唤醒；配对鉴权底层自动无感合并同设备记录并移除手动合并按钮"
+              ],
+    "exe_sha256":  "d5491ab7f25c35c500c5ed00dcfda6a5110b1440c6dfe92d80d5f2c21c42999d",
+    "exe_size_bytes":  20758016,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.2/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.2/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "82404882d4bcb749651689949ccc443eee06c9bbc00c3edb34352780d51b8232",
+    "apk_size_bytes":  66100,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.2/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.2/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
