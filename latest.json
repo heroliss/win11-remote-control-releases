@@ -1,0 +1,24 @@
+{
+    "host_version":  "2.4.5",
+    "shell_version":  "2.4.5",
+    "published_at":  "2026-12-01 02:21",
+    "notes":  [
+                  "重构纯血鸿蒙 NEXT 本手机设备码与实时屏幕共享：弃用受浏览器混合内容拦截的内置网页信令，升级为鸿蒙原生 NetworkKit WebSocket 双通道常驻信令 + C++ NAPI OH_AVScreenCapture 系统级桌面录屏，苹果 iPhone 网页端与 Windows 电脑端扫码/输码即可秒开高清实时手机画面与红点激光笔指导",
+                  "修复 H.264 硬件解码在部分鸿蒙/Chromium 内核上被误标为「软解」的问题（修正 powerEfficientDecoder 布尔假阴性判定），并升级 144Hz-\u003e60Hz 亚毫秒级精密节拍器、按需懒转换 NV12 与单参考帧 CABAC，消除帧间隔拍频抖动",
+                  "深度优化移动端 AV1 CPU 软解 (dav1d) 帧率稳定性：自动启用 NVENC 超低复杂度预设与 720p 自适应甜点分辨率，消除复杂运动场景下的 30~65FPS 剧烈波动",
+                  "新增「画面跟鼠」独立开关（支持边缘推屏与光标居中双模式，长按微调缩放倍率）与借鉴主流远控体验的半透明「虚拟鼠标」实体跟随挂件（支持左右键按住拖拽框选、刻度滚轮滑动与中键点击、左右手及尺寸自定义）"
+              ],
+    "exe_sha256":  "afa72d914c8011b8d815e5d2ac0d843cc2ccca8337569b70a9ae1989b58f973a",
+    "exe_size_bytes":  20840960,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.5/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.5/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "7f44d67574f16b9ef43c12dbda5e82a5c044baa0ba2c6367ac4fb0cc59b5628e",
+    "apk_size_bytes":  78461,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.5/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.5/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
