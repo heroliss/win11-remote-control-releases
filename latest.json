@@ -1,0 +1,24 @@
+{
+    "host_version":  "2.2.0",
+    "shell_version":  "2.2.0",
+    "published_at":  "2026-11-30 16:27",
+    "notes":  [
+                  "全功能按键分类体系与双翼全局去重：横屏左右双翼扩充收录 57 个零重复全套实用键（自动生成极简分类微分割线与语义微色标），竖屏底舱升级 6 大分类全集；移除易误触的「一键新虚拟屏」按钮，新增带二次确认的「关虚拟屏」",
+                  "全面防误触交互升级：「语音听写」改为点击开始说话 / 再点停止上屏（长按取消），所有横向拖动滑条升级为「仅按住圆点滑块可拖动、点击空白轨道不跳变」，消除设置面板内部嵌套滑动",
+                  "输入法光标智能聚焦与适度自动放大：手机弹起软键盘时自动追踪并适度放大输入框光标区域，彻底解决顶部地址栏或高处输入框被顶出屏幕外看不见的问题",
+                  "体验细节全面完善：切屏键长按弹出多屏快速选择列表、放大镜长按弹出无级倍数调节浮层、重构「网址接力」双向网页打开弹窗、修复截图画笔撤销/还原重置缩放视角并支持「还原可被撤销」、动态提示时长（最短 2 秒）及重构鸿蒙/安卓启动页双层不重叠卡片与零缓存残留清理"
+              ],
+    "exe_sha256":  "dd2d4cfccb60e60344206ed7b5f5d92274383f92c8a3e90fc3b6d1613a0a17f4",
+    "exe_size_bytes":  20538368,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.2.0/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.2.0/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "1d4d19397acaf394b0377e86a47450fe964e09394b3235ce919ced09758515b6",
+    "apk_size_bytes":  70196,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.2.0/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.2.0/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
