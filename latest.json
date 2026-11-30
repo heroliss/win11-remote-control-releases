@@ -1,0 +1,24 @@
+{
+    "host_version":  "2.4.0",
+    "shell_version":  "2.4.0",
+    "published_at":  "2026-11-30 18:59",
+    "notes":  [
+                  "桌面端无边框一体化窗口与网页右键菜单屏蔽：去掉系统顶部标题栏与 1px 窄边，保留原生圆角阴影、顶栏拖拽、双击最大化、八向缩放窗口大小及最小化/最大化/关闭按钮，并彻底移除网页「刷新/打印/另存为」右键菜单",
+                  "滚轮中键合一与防误触硬件微动规范：将鼠标中键融合进「滚轮·中键」滑槽（滑动滚轮、轻点即中键），仅保留左键/右键/滚轮键带专属斜纹微动样式，其余普通按键一律手指抬起完成点击时生效",
+                  "移除冗余「无线外设舱」与内置直贴自动粘贴勾选框：所有外设功能已独立为一等快捷按键；文件剪贴、拍图直贴、剪贴板发图及文本写入界面内均直接提供「写入后自动粘贴 (Ctrl+V)」勾选框",
+                  "全端按钮排版精简与大众化通用文案：精简横竖屏全部按键主副标题消除省略截断，并清理前后台特定显卡型号描述改为面向大众用户的通用专业说明"
+              ],
+    "exe_sha256":  "0fc9cf6e701489daef8543750756f6d452377a0a984c7f928fb17e1a2b36c6d7",
+    "exe_size_bytes":  20712960,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.0/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.0/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "51744fd68554776536271f427e9db63654f605051e562f683eb863fcacdcf698",
+    "apk_size_bytes":  66103,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.0/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.0/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
