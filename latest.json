@@ -1,0 +1,24 @@
+{
+    "host_version":  "2.3.0",
+    "shell_version":  "2.3.0",
+    "published_at":  "2026-11-30 17:36",
+    "notes":  [
+                  "流媒体与切网清晰度根治优化：默认采用全机型 100% 硬解零卡顿的 H.264 High (CABAC)，新增 AV1 硬件解码能力探测与 CPU 软解卡顿自动保护回退；中转切回局域网时 0ms 瞬时释放旧限速并强制全码率关键帧，消除切网后数秒模糊与 Wi‑Fi 微突发卡顿",
+                  "商业策略与周期套餐升级：局域网直连免登录完全免费，跨网远程连接（公网 P2P 打洞永久免费 + 每月赠 500MB 1.2Mbps 应急云中转）登录免费账号即可开启；全面升级为周卡/月卡/季卡/年卡周期套餐，彻底取消永不过期包",
+                  "设备防误合并与无损拆分还原：收紧自动合并条件防止同型号不同手机误合，已合并记录保留完整子快照并支持随时一键「拆分还原」",
+                  "操控与全屏体验细节打磨：移除手机侧边物理音量键拦截以完全保留原生系统音量调节；恢复并强化横屏左上角切屏键「切屏中…」高亮状态与防连点保护；浏览器端每次进入横屏或竖屏均自动弹出一次顶部真全屏引导条"
+              ],
+    "exe_sha256":  "559411483877f6d24f7e2dfb96c346e7699218c2b77743eaf991bb2e5baeb2d6",
+    "exe_size_bytes":  20678656,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.3.0/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.3.0/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "f7694b90ebd4a685cfb9d18cee56152b6d7b5d4580deca3125601b0370e56c22",
+    "apk_size_bytes":  66103,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.3.0/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.3.0/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
