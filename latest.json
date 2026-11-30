@@ -1,0 +1,24 @@
+{
+    "host_version":  "2.4.1",
+    "shell_version":  "2.4.1",
+    "published_at":  "2026-11-30 20:19",
+    "notes":  [
+                  "彻底根治多次重连/切换后硬件编码器泄漏退化为 CPU 软编卡顿：补齐 Media Foundation 异步硬件 MFT IMFShutdown::Shutdown + IMFActivate::ShutdownObject 与 COM 激活数组释放，杜绝耗尽显卡硬件编码会话上限导致局域网掉帧与 AV1 失效",
+                  "彻底解决电脑视频暂停几秒后再播放瞬间剧烈卡顿：视频轨升级为 90kHz 真实单调墙钟 RTP 时间戳（消除静态间隙后手机端 WebRTC JitterBuffer 暴涨），配合硬件编码器 MinQP=18 与紧凑 VBV 缓冲杜绝恢复播放瞬间码率爆炸",
+                  "Win11 托盘后台反节流 (ProcessPowerThrottling) 与零休眠局域网发包：禁止系统最小化到托盘后将定时器退化为 15.6ms 或降级 EcoQoS 效能核，局域网帧发送零额外等待，搭配 20ms 抗 Wi‑Fi 聚合抖动缓冲实现满帧丝滑",
+                  "AV1 双端硬件与手机 CPU 软解 (dav1d) 全机型流畅可用：具备 AV1 硬解芯片的手机直享 2K60 原画，无硬件 AV1 解码器的主流手机自动匹配 1080p60 丝滑省流模式（省流约 40% 且不再被误判踢回 H.264）"
+              ],
+    "exe_sha256":  "6136ca39a1a26ee2562aaad1b10604f7f57951d72f6d53dcaef793c6b9b32c4f",
+    "exe_size_bytes":  20711424,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.1/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.1/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "e772d0d3fe8d0bedbdf62eb3c9735c6d85a0393ac5dfcc61f11caa4cea5dafdc",
+    "apk_size_bytes":  66103,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.1/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.4.1/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
