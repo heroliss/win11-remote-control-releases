@@ -1,0 +1,24 @@
+{
+    "host_version":  "2.0.0",
+    "shell_version":  "2.0.0",
+    "published_at":  "2026-11-30 11:34",
+    "notes":  [
+                  "全新双轨「云端账户系统」上线（免登录游客照常即扫即连；登录账号可一键免密漫游名下所有电脑、全设备共享高速中转流量池、跨端备份恢复自定义按键布局）",
+                  "修复移动端客户端更新体验：安卓/鸿蒙4.x点击「检查更新」发现新版后立即自动高速流式下载并拉起系统安装器（自动引导未知来源安装权限）；纯血鸿蒙端支持一键清理旧缓存热升级最新远控内核",
+                  "新增多机型硬件能力精准感知与差异化自适应：按设备动态区分物理音量键、华为侧滑智控滚轮、折叠屏展开近方屏防误锁、M-Pencil/Apple Pencil/S-Pen 1:1 悬停预览与笔杆侧键右键、iPhone iOS 18+ Taptic 清脆微震及外接键鼠 ⌘ 映射",
+                  "新增多设备同连「主控防抢独占锁 / 自由协同共控」实时切换与一键接管控制权胶囊，多台手机/电脑同时连接不抢鼠标"
+              ],
+    "exe_sha256":  "c2ddcd9c74eb64eaa76c400858bff904fe5fe75876dddb3748134d753cd1d8b8",
+    "exe_size_bytes":  20444160,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.0.0/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.0.0/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "1b28ca25587a013746339a80d3aa08a1500808fe7faba4fe3dd995ed12f09e9d",
+    "apk_size_bytes":  41440,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.0.0/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.0.0/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
