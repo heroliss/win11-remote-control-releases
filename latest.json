@@ -1,0 +1,24 @@
+{
+    "host_version":  "1.9.7",
+    "shell_version":  "1.9.7",
+    "published_at":  "2026-11-30 09:41",
+    "notes":  [
+                  "升级「按住说话」免键盘语音输入为 Cloudflare Whisper 神经网络大模型 + Win32 繁简归一化 + 本机离线双擎兜底，解决口语/短句不识别问题",
+                  "彻底根治 Wi-Fi 切换移动数据 (5G) 出现无 UI 全黑屏 Bug：前端原地信令无损漫游不重载页面、后端自动剥离 /r/\u003croom\u003e 静态路由并自愈哈希资源、内置 3.4 秒防黑屏看门狗",
+                  "竖屏模式默认精编排满 7 行 × 4 列共 28 枚零重复高频实用按键（中间独立顺滑滚动，顶部左右键与底部双栏常驻不遮挡），默认优先启用更省流清晰的 AV1 硬件编码",
+                  "升级体感飞鼠为 3D 四元数无死角姿态引擎：新增「当前手机倾斜姿态一键设为感应原点」（完美适配斜躺/侧卧玩手机）及「飞鼠上下方向反转」开关"
+              ],
+    "exe_sha256":  "a59839c43e25af194f6c85672129e052c5205b431c6d782ed196a686bf71200e",
+    "exe_size_bytes":  20289024,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.7/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.7/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "d1f3aaaf2c1836a8e27fac5a7c531680067b066867640ee66a5492715ac6747c",
+    "apk_size_bytes":  41439,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.7/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v1.9.7/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
