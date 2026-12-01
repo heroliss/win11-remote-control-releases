@@ -1,0 +1,24 @@
+{
+    "host_version":  "2.6.0",
+    "shell_version":  "2.6.0",
+    "published_at":  "2026-12-01 17:12",
+    "notes":  [
+                  "品牌全面焕新为「Liss 远控 (LissRemote)」：统一全端窗口、图标、门户与阿里云邮件发信署名，覆盖 Windows 10/11、HarmonyOS NEXT、Android 及全平台浏览器无损互通",
+                  "新增独立网页统一账号与安全中心 (/auth.html) 与多端免密 SSO 回跳：支持浏览器密码管家自动保存、一键授权自动唤醒桌面客户端 (.exe) 及手机 App 深链同步",
+                  "上线「手机号 + 电子邮箱」一账通双凭证绑定与无损账号合并引擎：支持任意已绑凭证通用登录，并可将分别注册的手机账号与邮箱账号名下设备、卡密与高速流量包一键无损合并",
+                  "完善注册双次确认密码实时比对、阿里云安全短信通道【恒创联众】网关说明，并修复桌面端注册后绑定状态与底部文案未即时刷新问题"
+              ],
+    "exe_sha256":  "1907b6a2e4b3843a6d1b8f41f7870bba6c35a4163623908792d36b6f28ea6f59",
+    "exe_size_bytes":  21385216,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.6.0/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.6.0/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "db0852b3fb0c97505f2d89dd0ace5c9114b6bef798fadac30940aac2e1742df8",
+    "apk_size_bytes":  103037,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.6.0/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.6.0/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
