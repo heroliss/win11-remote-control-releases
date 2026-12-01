@@ -1,0 +1,24 @@
+{
+    "host_version":  "2.7.0",
+    "shell_version":  "2.7.0",
+    "published_at":  "2026-12-01 21:19",
+    "notes":  [
+                  "电脑端与三端手机主页全面重构升级：色彩分层工作台、SVG 可视化图表（就绪度圆环、双环中转额度图、空间等比显示器排布图、60s 实时硬件波形），彻底根治手机端登录账号省略截断、输入框挤压与刷新回顶问题",
+                  "新增云端中转消耗主动提醒、实时剩余额度胶囊与一键开关：支持在远控顶栏与设置面板实时查看免费/专线剩余中转流量并随时切换仅免费直连或允许中转兜底",
+                  "5G 远控音画清晰度与防卡顿升级：免费应急中转码率上限提升至 1.8 Mbps 流畅 30fps，配套蜂窝/中转自适应音频抗抖动缓冲与零爆音平滑重同步",
+                  "5G 手机共屏零积压流控与跨桌面四态指引标：新增端到端 frame_ack 滑动窗口与断连即时清队列，支持点击、右键圈注、双击、四向滑动指引在手机桌面与其他 App 上层全局精准悬浮"
+              ],
+    "exe_sha256":  "400f744bd950f61fd058988a9e33a84bf5c38959f486f21fc728f2241c1e40c7",
+    "exe_size_bytes":  21449216,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.7.0/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.7.0/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "b7107c66bb7eb32acd1dd5bd088b85caca3d0990e52767a29df1a0402d97ae64",
+    "apk_size_bytes":  107133,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.7.0/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.7.0/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
