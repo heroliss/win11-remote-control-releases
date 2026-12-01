@@ -1,0 +1,24 @@
+{
+    "host_version":  "2.5.1",
+    "shell_version":  "2.5.1",
+    "published_at":  "2026-12-01 12:50",
+    "notes":  [
+                  "升级防休眠与防失联守护中心：采用 powercfg /qh 精准读取系统真实电源/合盖设定，原本已达标项显示绿色不可点击态，仅在本程序修改时自动快照并支持一键精准恢复原设定值",
+                  "大幅提速手机共屏并支持跨桌面激光红点指示：新增 WebRTC P2P 二进制快传通道绕开云端中转带宽瓶颈、解除手机退回桌面后的后台帧率节流，修复电脑端鼠标点击脉冲红点并在手机桌面上层实时投射红点指示",
+                  "恢复原生客户端 60Hz 体感飞鼠硬件陀螺仪直通（兼容局域网 HTTP 秒连），并修复后台与网页端右键菜单被误屏蔽问题（仅限 Windows 客户端 exe 内隐藏浏览器默认右键菜单）",
+                  "打通阿里云邮件推送 DirectMail 与号码认证短信 Dypnsapi 双通道验证码实时下发与核验"
+              ],
+    "exe_sha256":  "8561e8517ed178da4b3a21f864f64cee46e573e12ab728a6acbcb4d5a6720d9c",
+    "exe_size_bytes":  21244416,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.5.1/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.5.1/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "dc83d641fc93790137e627e6268fb16be3166f0e30069db17b3d212afa3c480c",
+    "apk_size_bytes":  98939,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.5.1/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.5.1/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
