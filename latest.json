@@ -1,0 +1,25 @@
+{
+    "host_version":  "2.5.0",
+    "shell_version":  "2.5.0",
+    "published_at":  "2026-12-01 10:48",
+    "notes":  [
+                  "升级虚拟鼠标体验与输入法唤醒修复：加宽中央滚轮与一键中键微动、拖拽虚拟鼠标实现 1:1 绝对像素紧锁跟手、支持平板/折叠屏按屏幕尺寸等比放大，并与局部狙击放大镜自动智能互避；彻底修复光标已在输入框内时点击「输入法」按钮无法呼出手机软键盘的问题",
+                  "拆分「串流分辨率」与「目标帧率」独立设置并修正硬解识别：支持原画/2K/1080P/720P 与 30~144FPS 自由组合，解除 AV1 手动切高分辨率时不生效的限制，修正 H.264 硬解被误判为 CPU 软解的问题并清晰标注软硬解码器详情",
+                  "上线严格手机号/邮箱 + 6 位安全验证码账户注册体系，重塑手机端首页「已绑定设备免密秒连」与「添加新设备验证配对」分区交互",
+                  "提速手机共屏流水线并支持全局横幅与全量提示历史：升级 4 帧滑动窗口与高码率保帧策略，提示消息完整保留时间戳历史并在切回手机桌面时通过顶部横幅全局提醒",
+                  "电脑端新增「防休眠不断联」一键开关与「远控防失联与电源守护中心」：一键检测并排除自动睡眠/休眠、笔记本合盖断联、网卡节能断网、UAC 暗屏黑屏、开机自启与防火墙隐患"
+              ],
+    "exe_sha256":  "27c0101fac8e5a4d080ffefafaf9299283fc2bf0ba00b066d34dc2cbcb73a551",
+    "exe_size_bytes":  21144576,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.5.0/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.5.0/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "8dbd913d11549828e9acc710cc7a58791209ab2fa9d1bbf47575804fffbb7dda",
+    "apk_size_bytes":  94845,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.5.0/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.5.0/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
