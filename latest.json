@@ -1,0 +1,24 @@
+{
+    "host_version":  "2.8.0",
+    "shell_version":  "2.8.0",
+    "published_at":  "2026-12-01 23:33",
+    "notes":  [
+                  "手机共屏原生局域网零拷贝超清加速：鸿蒙 C++ (:8791) 与安卓原生双端内置 Keep-Alive 裸二进制帧直出通道，支持 1600P 超清 / 1200P 高清 / 960P 省流实时切换，同 Wi-Fi 摆脱云端中转与后台限流直达 45~50FPS",
+                  "跨桌面红点指引破局升级：纯血鸿蒙 NEXT 独创免受限权限「画中画 3×3 实时红点位置雷达悬浮窗」，退回桌面或任意第三方 App 均实时可见红点方位与提示；安卓端启动共屏前智能检测并引导开启跨应用红点悬浮窗",
+                  "手机端四页清爽架构与零溢出排版：网页主控端、鸿蒙 NEXT 与安卓全面升级底部四页导航（设备 / 连接 / 共屏 / 账号），额度进度条双行防溢出，双凭证绑齐智能切换为「换绑 / 凭证管理」",
+                  "桌面端自适应缩放、对称远控布局与全链路防误触二次确认：支持宽屏流体缩放、「远控他机」左右等高对称对齐、网络体检三码实时联动预览、激活码获取说明弹窗及重要系统操作二次确认"
+              ],
+    "exe_sha256":  "0df6df64b9874c7e2a06471e6f4d9d627e205a7b6bd61a1ef1090c9f431ec815",
+    "exe_size_bytes":  21490176,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.8.0/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.8.0/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "3662f0044e40ea68a91caef2234508e9f8c12721f869871186ab6c01f2c3dd9f",
+    "apk_size_bytes":  115325,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.8.0/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.8.0/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
