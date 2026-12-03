@@ -1,0 +1,24 @@
+{
+    "host_version":  "2.9.1",
+    "shell_version":  "2.9.1",
+    "published_at":  "2026-12-04 05:04",
+    "notes":  [
+                  "全谱系 Opus 音频引擎升级：在默认推荐 Opus 64k、极省流 32k 与 128k 基础上新增 Opus 192k 超清 / 256k 母带 / 320k 录音室臻品与 RFC 6716 满血封顶 510k（加 48kHz 无损 PCM），局域网与直连下 32k~320k 均享单包 MTU 内 1 帧前向纠错",
+                  "Win11 开始菜单与任务栏托盘拖拽修复：精确排除 XAML Shell 浮层误判与坐标舍入偏移，拖拽开始菜单固定磁贴及系统托盘图标丝滑跟手",
+                  "桌面端真无边框全屏、系统热键穿透与侧翼共存：电脑控电脑支持无边框全屏遮盖任务栏、前台捕获转发 Win/Alt+Tab 等系统组合键、远程真光标形态同步，并新增顶栏「▾ 工具箱」与可共存的触控侧翼",
+                  "实时会话管控、只读投屏/请求投屏与企业级安全代理：电脑/手机端均可实时查看在线连接并一键踢出或切只读/全控，新增被控端禁本地物理键鼠（Ctrl+Alt+U 紧急解锁）、断连自动锁屏与系统/HTTP/SOCKS5 代理设置"
+              ],
+    "exe_sha256":  "6fa2f95367a781f4b32e72f9f3207400364e1ec5b3447a5d6122f01af0a13793",
+    "exe_size_bytes":  24600064,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.1/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.1/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "2f6ebabb0681fd0365119aaae6095b36adefe1c1c20e6a21f2e2ece8d11924e7",
+    "apk_size_bytes":  119421,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.1/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.1/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
