@@ -1,0 +1,24 @@
+{
+    "host_version":  "2.9.3",
+    "shell_version":  "2.9.3",
+    "published_at":  "2026-12-04 07:55",
+    "notes":  [
+                  "多屏独立投屏与多设备完全解耦：新增按需独立捕获池，支持投屏勾选 1 块或多块物理/虚拟屏（或跟随主控），主控手机切屏/旋转不再干扰正在观看指定屏幕的投屏或无线副屏设备",
+                  "三角色隐私沙箱与权限分级：明确区分「主控端 / 我的副屏 / 外部访客」三大角色；访客端零泄露电脑屏幕总数、型号、IP 与中转流量，单屏隐藏切换条、多屏匿名展示「共享画面 1..N」；已登录副屏支持一键切换为操控，并支持单条投屏链接独立收回与在线替对方切屏",
+                  "所有程序列表统一双方向虚拟屏入口：电脑端、手机端移入面板与虚拟屏页均同时常驻「+ 横屏放入」与「+ 竖屏放入」，并修复多屏实时屏幕墙缩略图显示",
+                  "全平台 UI 清爽重构与新手决策辅助：远控设置中心重构为六大分类与三子分区（新增一键场景预设、清爽精简/全能快捷键库一键切换及中文决策说明）；Windows 控制台精简主页为三张核心卡片并整合四子分区系统设置中心；网页门户设备卡收敛为「远程控制 / 副屏观看 / 小工具 ▾」三按钮并新增免密请求投屏"
+              ],
+    "exe_sha256":  "7c1473484b73b6c1a37381c288d78a9891b39863e84fc01bb72c7f24c5cd9d99",
+    "exe_size_bytes":  24958464,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.3/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.3/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "c4c0b94a854b07eb0c78fe99609ccc151faff25ecb13d8cfede0408b61597855",
+    "apk_size_bytes":  119421,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.3/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.3/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
