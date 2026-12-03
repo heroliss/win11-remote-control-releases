@@ -1,0 +1,24 @@
+{
+    "host_version":  "2.9.2",
+    "shell_version":  "2.9.2",
+    "published_at":  "2026-12-04 06:48",
+    "notes":  [
+                  "根治单窗直投缩放与高刷切屏闪退：修复 sharp 读回旧尺寸纹理越界及 D3D11/NVENC 竞态，新增窗口快照持久化与开机自愈，修复 Antigravity/Electron 窗口单窗直投后无法拖动及鼠标左上偏移问题",
+                  "局域网 60/144Hz 满帧回归：ABR 动态调码率改为零重建在线调整（彻底消除 1 秒硬件重建停顿），并修复低活动画面误触发 18fps 限帧陷阱",
+                  "局域网音频零爆破音与零卡顿：新增解码前 Opus 序列重排缓冲环、纯浮点无损送编、WASAPI 静音尾部平滑过渡与 24ms 稳态输出，根治 Wi-Fi 乱序爆破与微卡顿",
+                  "纯享只读投屏安全与隐私全面升级：推出零干扰纯享投屏视图（仅保留分辨率/FPS/延迟/音量/截图/全屏），后端彻底剥离机主剩余流量、IP 与配置信息，根治 401 报错与访客退出误锁机主电脑，并支持免登录访客直链与纯网页端系统音频共享/Document PiP 悬浮小窗"
+              ],
+    "exe_sha256":  "9117ccedd673920ea8fbd5a058c9ce779f824a0be289803f89e5365fb2124bcd",
+    "exe_size_bytes":  24676864,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.2/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.2/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "04c5eb8e66838756f337d64b0c5fd104b020980a1837be704084d6bbd55cf3fe",
+    "apk_size_bytes":  119421,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.2/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.2/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
