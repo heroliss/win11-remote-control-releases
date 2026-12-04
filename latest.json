@@ -1,0 +1,24 @@
+{
+    "host_version":  "2.9.4",
+    "shell_version":  "2.9.4",
+    "published_at":  "2026-12-04 12:36",
+    "notes":  [
+                  "修复滚轮摇杆与微动鼠标长拉松手后持续滚动的卡滞 Bug：增加 DOM 卸载保护、window/document 全局抬手兜底监听，并在拇指按住侧翼/底栏按键期间自动延迟局部重绘",
+                  "全面修复「单窗直投」横竖屏来回切换时的尺寸畸变、任务栏遮挡与漂移 Bug：直投模式下不再被自动切屏误切走；后端改用 rcWork 有效工作区等比缩放+居中定位并实时回推最新窗口尺寸，横竖旋转自动按手机实际舞台比例重适配并居中",
+                  "升级双指手势物理体验：直接双指平行移动=页面滚动并新增丝滑惯性滚轮（一触即停）；轻微缩放+同步移动（任意方向，不再受反向点积限制）即可顺滑缩放并拖动画布，并抬高 1.0x 磁吸回弹阈值至 1.06x 彻底杜绝微缩放误锁滚轮",
+                  "精简重构横/竖屏默认常用按键布局并突出亮点功能：移除低频冷门快捷键、补齐左右上下方向键（支持按住连发）与空格键，并将「移入程序（新屏·单窗直投）」以翡翠高亮卡片置顶于横/竖屏「多屏与窗口调度」首区（自动保留所有用户自定义按键）"
+              ],
+    "exe_sha256":  "f951979549d0661a5f0ed4eab885853a06796941a9ccf901d63ce3c103240ec3",
+    "exe_size_bytes":  25001472,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.4/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.4/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "f8174b084e52d8c3df0326d380a766010cd886760adce79efd62d2c7c675276a",
+    "apk_size_bytes":  119420,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.4/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.4/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
