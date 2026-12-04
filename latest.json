@@ -1,0 +1,24 @@
+{
+    "host_version":  "2.9.5",
+    "shell_version":  "2.9.5",
+    "published_at":  "2026-12-04 13:33",
+    "notes":  [
+                  "全面重构「禁用本地物理键鼠」安全机制：修复底层钩子吞键导致 Ctrl+Alt+U 失效的根因；新增防自锁保护（无远控操控连接时阻止误锁）与「远控连入自动禁用」持久策略；支持 4~8 位本机密码解锁（连错 5 次自动锁屏）与对远控隐形的桌面顶部解锁提示 HUD",
+                  "彻底修复全局 Toast 提示横幅被外设工坊与设置弹窗遮挡的堆叠层级 Bug，同步修复「按键与界面」中「清爽精简布局 / 全能完整快捷键库」一键切换失效问题，并将「悬浮摇杆」「传感器工坊」「禁本地键鼠」「投屏副屏」「隐私防窥」纳入横/竖屏默认布局",
+                  "全面升级传感器外设工坊：修复顶部横向页签点击跳回最左侧；打通原生陀螺仪桥接修复体感飞鼠与 3D 雷达；安卓/鸿蒙原生壳直报真实电量与定位并新增安卓原生麦克风免 HTTPS 录音；移除慢速 Whisper 听写并新增一键唤起手机输入法语音直输；双向剪贴板搜索新增关键词高亮；无线音箱防误触黑幕改为滑动解锁彻底杜绝误触与点击穿透",
+                  "重构悬浮摇杆/按键自定义体验：弹窗独立挂载至顶层并补全明显关闭与取消按钮；内置预设从 3 个扩展至 7 大实用场景（新增浏览网页、视频追剧、音乐播放、办公 PPT，各场景独立保存修改）；新增滚轮摇杆模式、按住连滚按钮与常用键值一键快选"
+              ],
+    "exe_sha256":  "38e34cd6c1d1cf5ac885e9f28ac7a64263aeae6f89b43977e923b343e8f2dab9",
+    "exe_size_bytes":  25084928,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.5/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.5/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "cf809f87826377de955025754a001f23a63dd5b70ce5881fc3fc6f81348a6dc5",
+    "apk_size_bytes":  123517,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.5/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.5/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
