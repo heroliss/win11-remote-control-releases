@@ -1,0 +1,25 @@
+{
+    "host_version":  "2.9.6",
+    "shell_version":  "2.9.6",
+    "published_at":  "2026-12-04 14:58",
+    "notes":  [
+                  "全新动静双态画质优化引擎（Build-to-Sharp 渐进变清晰）：画面静止后自动按真实链路间隔补清模糊文字（动态调低 MinQP 并按真实经过时间分配 VBV 残差预算），收敛后自动 0 带宽休眠；ABR 网速恢复时自动补清静止画面，无需晃动鼠标",
+                  "彻底根治光标闪烁导致的画面反复发糊振荡：统一 WGC 与补帧单调时间戳消除 JitterBuffer 锯齿误触发；新增微动滤波器识别 530ms 光标闪烁不放大 6 倍尾帧、不破坏静止清晰态；修复 HEVC 55ms 背压循环强制模糊 IDR 与 ABR 目标码率自引用跳变 Bug",
+                  "设置页「清晰度与帧率」新增「动静画质优化策略」（动静平衡 / 极清文字优先 / 流畅低延迟）与静止自动变清开关，均支持 0ms 热生效不闪屏不断连",
+                  "横屏左侧翼与竖屏底部按键默认将「输入与操控视角」置顶、将「多屏与窗口调度（移入程序等）」调整至第 2 位（自动无损迁移老用户布局，保留全部自定义按键）",
+                  "全面重构双指滚轮与缩放/拖屏手势引擎：修复异步单指 pointermove 与对角手势误触发缩放、长滚动中途被劫持拖屏、1.07x 隐形微缩放陷阱及单指接力误抢；新增「纯双指滚轮」模式与捏合防误触强度、自然/传统滚轮方向、轴向防漂移、滚轮惯性、接力滑行、放大抵边自动转滚轮等精细偏好设置，并修复触控板惯性开关刷新重置 Bug"
+              ],
+    "exe_sha256":  "c8b2b4527204ac26207e9ee39ced0d4c5e62e577552604d4f3f67f33261ee418",
+    "exe_size_bytes":  25123840,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.6/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.6/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "43cc17f921e52c90e564b47168c2d855cdd382f16089fe0f403e11a2a80e41da",
+    "apk_size_bytes":  123517,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.6/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.6/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
