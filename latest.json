@@ -1,0 +1,25 @@
+{
+    "host_version":  "2.9.8",
+    "shell_version":  "2.9.8",
+    "published_at":  "2026-12-04 16:26",
+    "notes":  [
+                  "根治「自动渐进变清晰」开启后卡顿掉帧：移除动静切换时对硬件编码器 ICodecAPI 的频繁中途重置与 IDR 风暴，并锁定标称帧步长，静止画面无卡顿自然收敛清晰",
+                  "解耦「全屏沉浸」与「状态栏」并修复状态同步：点击全屏不再自动隐藏状态栏，修复横屏侧翼/竖屏网格/电脑顶栏/投屏栏/设置页中全屏与状态栏按钮高亮失步问题",
+                  "单窗直投 UAC 管理员安全桌面无缝桥接：单窗直投期间弹出 UAC 确认框时自动切至主屏安全桌面并精准响应点击，点完「是/否」零毫秒自动回到原直投窗口",
+                  "竖屏面板全自定义统一架构 + 锁屏右滑解锁：顶部左键/滚轮/右键与底部只读锁/横竖屏/虚拟屏/设置全部融入同一可滑动编排网格（仅「设置」必留），三颗鼠标键保留横屏同款滑动提示样式；锁屏轻点画面弹出悬浮「右滑解锁」胶囊，设置页亦新增直控开关",
+                  "全新「多窗直投池」：支持同时直投多个电脑窗口并像虚拟屏一样通过 ◀/▶ 或切屏键左右自由切换，自动前置与唤醒最小化窗口，支持单窗独立关闭与断开全量还原"
+              ],
+    "exe_sha256":  "42cb8773cd40b44ec1d54868241a48e9a1aa9971610d279abc815a56f6f9f817",
+    "exe_size_bytes":  25164288,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.8/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.8/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "824990bb936ef9168bc867cbee4d01cb4338fe5000f50796b9cf290962ad73ab",
+    "apk_size_bytes":  127613,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.8/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.8/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
