@@ -1,0 +1,24 @@
+{
+    "host_version":  "2.9.7",
+    "shell_version":  "2.9.7",
+    "published_at":  "2026-12-04 15:40",
+    "notes":  [
+                  "重构「放大镜 4:4:4 锐利原画源」：支持按原屏 2K 分辨率直采（低清省流模式下放大仍看原生锐度）、超 2.6MB 自动降级高画质 JPEG 不再静默丢弃、静止等待由 1.6s 缩短至 650ms，并在放大镜底部胶囊实时显示 4:4:4 生效徽章",
+                  "横屏双侧翼人机工程对称升级：左键与右键统一对齐在左右两侧翼第 3 个黄金拇指位（滚轮条移至右侧第 4 位确保像素级水平齐平，彻底告别顶部误触）；移除右侧顶部不协调的横竖屏小横条，将统一风格的「横竖屏」按键移入左侧「屏幕」分区（原「多屏」更名为「屏幕与窗口」）",
+                  "iOS / Android / 鸿蒙全平台深水区兼容修复：修复 iOS Safari gesturechange 劫持双指滚轮、iOS 18 震动误播木琴音效、iOS AudioContext 异步失效与低电量视频暂停、iOS 输入框小于 16px 自动放大、iOS 13+ 陀螺仪权限与双陀螺仪 2 倍抖动；修复局域网 HTTP 下 H.265 黑屏竞态与 hev1-\u003ehvc1 死循环并补齐 5.5s 解码看门狗；修复安卓/鸿蒙 WebView 字体缩放、拍照直传、原生截屏/WAV 保存及鸿蒙退出卡竖屏 Bug",
+                  "内测前 P0 安全与计费止血：修复 Cloudflare Worker 公网 WS 空引用隐患、区分官方中转与自备 BYOK Cloudflare TURN 杜绝中转流量超额账单，并拦截本机 Origin: null 跨站管理请求"
+              ],
+    "exe_sha256":  "d7194136bec0822bf14765652e5511121d3358523ae61a92fe68f2fab884b775",
+    "exe_size_bytes":  25136128,
+    "exe_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.7/win11-remote-host.exe",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.7/win11-remote-host.exe"
+                 ],
+    "apk_sha256":  "6c9af5c0207417873d42ab60ea17451001dec4ca4afb2af0d6198aebd5641938",
+    "apk_size_bytes":  127610,
+    "apk_urls":  [
+                     "https://gh-proxy.com/github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.7/win11-remote-control.apk",
+                     "https://github.com/heroliss/win11-remote-control-releases/releases/download/v2.9.7/win11-remote-control.apk"
+                 ],
+    "appgallery_url":  ""
+}
